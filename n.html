@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamari Kahani ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink-light: #ffebf0;
+            --pink-main: #ff85a2;
+            --pink-dark: #f06292;
+            --soft-white: #ffffff;
+        }
+
+        body {
+            background-color: var(--pink-light);
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            color: #444;
+        }
+
+        
+        .hearts-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: var(--pink-dark);
+            margin-bottom: 10px;
+        }
+
+        .love-note {
+            font-style: italic;
+            color: #777;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        
+        .album-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .photo-card {
+            background: var(--soft-white);
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-10px) rotate(2deg);
+        }
+
+        .photo-placeholder {
+            width: 100%;
+            height: 300px;
+            background: #eee;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            object-fit: cover;
+            border: 2px dashed var(--pink-main);
+        }
+
+        .caption {
+            font-family: 'Dancing Script', cursive;
+            text-align: center;
+            margin-top: 15px;
+            font-size: 1.4rem;
+            color: var(--pink-dark);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: var(--pink-main);
+        }
+
+        
+        .hinglish-badge {
+            display: block;
+            margin-top: 5px;
+            font-size: 0.85rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hearts-bg" id="hearts"></div>
+
+    <header>
+        <h1>For My Princess ✨</h1>
+        <p class="love-note">
+            "Tumhare saath har moment special hai. This is just a small digital ghar for our memories."
+        </p>
+    </header>
+
+    <div class="album-container">
+        
+        <div class="photo-card">
+            <div class="photo-placeholder">Add Photo 1 Here</div>
+            <div class="caption">
+                Pehli Mulaqat ❤️
+                <span class="hinglish-badge">Jab maine tumhe pehli baar dekha tha...</span>
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <div class="photo-placeholder">Add Photo 2 Here</div>
+            <div class="caption">
+                Cutest Smile! 😊
+                <span class="hinglish-badge">Tumhari smile se zyada sukoon kahin nahi.</span>
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <div class="photo-placeholder">Add Photo 3 Here</div>
+            <div class="caption">Best Date Ever 🍕<span class="hinglish-badge">Wo pizza aur tumhari baatein!</span></div>
+        </div>
+
+        <div class="photo-card">
+            <div class="photo-placeholder">Add Photo 4 Here</div>
+            <div class="caption">Long Walks 🌙<span class="hinglish-badge">Bas tumhara haath pakad ke chalna hai.</span></div>
+        </div>
+
+        <div class="photo-card">
+            <div class="photo-placeholder">Add Photo 5 Here</div>
+            <div class="caption">Sleepy Head 😴<span class="hinglish-badge">Kitni cute lagti ho sote hue!</span></div>
+        </div>
+
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 6 Here</div><div class="caption">Candid Click 📸 <span class="hinglish-badge">Bina bataye khinchi gayi best photo!</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 7 Here</div><div class="caption">Movie Night 🍿 <span class="hinglish-badge">Tumhe film dekhni thi, mujhe bas tumhe.</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 8 Here</div><div class="caption">Shopping Day 🛍️ <span class="hinglish-badge">Tumhara favourite kaam, mera favourite tum.</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 9 Here</div><div class="caption">Sunset Vibe 🌅 <span class="hinglish-badge">Sun se zyada tum glow kar rahi thi.</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 10 Here</div><div class="caption">Happy Us! 💖 <span class="hinglish-badge">Nazar na lage humari jodi ko.</span></div></div>
+        
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 11 Here</div><div class="caption">Messy Hair 🎀 <span class="hinglish-badge">Bikhre baal, aur bhi zyada pyaari.</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 12 Here</div><div class="caption">First Gift 🎁 <span class="hinglish-badge">Ye humesha mere paas rahega.</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 13 Here</div><div class="caption">Ice Cream Date 🍦 <span class="hinglish-badge">Thand mein ice cream, aur tumhara saath.</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 14 Here</div><div class="caption">Traditional Look ✨ <span class="hinglish-badge">Uff! Kya lag rahi thi tum.</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 15 Here</div><div class="caption">Funny Face 😜 <span class="hinglish-badge">Sabse zyada pagalpan tumhare saath!</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 16 Here</div><div class="caption">Rainy Day ⛈️ <span class="hinglish-badge">Baarish, chai aur tumhari yaadein.</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 17 Here</div><div class="caption">Special Occasion 🥂 <span class="hinglish-badge">Cheers to us, baby!</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 18 Here</div><div class="caption">Selfie Mode 🤳 <span class="hinglish-badge">Perfect angle mil hi gaya.</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 19 Here</div><div class="caption">Deep Talk 💬 <span class="hinglish-badge">Jab dil ki baatein khatam nahi hoti.</span></div></div>
+        <div class="photo-card"><div class="photo-placeholder">Add Photo 20 Here</div><div class="caption">Future Together 💍 <span class="hinglish-badge">Abhi toh bas shuruwat hai...</span></div></div>
+
+    </div>
+
+    <footer>
+        <p>Made with ❤️ for the most beautiful girl in the world.</p>
+        <p>"Tu hai toh I am alright!"</p>
+    </footer>
+
+    <script>
+        
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤️';
+            heart.style.position = 'fixed';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.top = '100vh';
+            heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            heart.style.opacity = Math.random();
+            heart.style.transition = 'top 5s linear';
+            
+            document.getElementById('hearts').appendChild(heart);
+            
+            setTimeout(() => {
+                heart.style.top = '-10vh';
+            }, 100);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 500);
+    </script>
+</body>
+</html>

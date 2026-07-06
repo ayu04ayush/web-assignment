@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golu Kumar Kushwaha - Biodata</title>
+  <style>
+    :root{
+      --bg:#f0f5ff;
+      --card:#ffffff;
+      --accent:#4b63ff;
+      --accent2:#8f9bff;
+      --muted:#5a6b85;
+      --radius:18px;
+      --max-width:880px;
+      --pad:26px;
+      font-family: "Poppins", system-ui, -apple-system, sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      margin:0;
+      background:radial-gradient(circle at top, #dbe4ff, #edf2ff, #f8faff);
+      color:#111827;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      padding:40px;
+    }
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 18px 40px rgba(20,20,40,0.15);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 280px 1fr;
+      animation: pop 0.6s ease;
+    }
+    @keyframes pop{
+      0%{transform:scale(0.92);opacity:0}
+      100%{transform:scale(1);opacity:1}
+    }
+    @media(max-width:760px){
+      .container{grid-template-columns:1fr;}
+    }
+    .side{
+      background:linear-gradient(180deg, var(--accent), var(--accent2));
+      color:white;
+      padding:var(--pad);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:16px;
+      position:relative;
+    }
+
+    .avatar{
+      width:140px;height:140px;border-radius:20px;background:rgba(255,255,255,0.15);
+      display:flex;align-items:center;justify-content:center;font-weight:700;font-size:26px;
+      color:white;backdrop-filter: blur(6px);
+      box-shadow:0 8px 16px rgba(0,0,0,0.18);
+    }
+    .name{font-size:24px;font-weight:700;text-align:center;letter-spacing:0.3px}
+    .role{font-size:15px;opacity:0.94}
+    .badge{background:rgba(255,255,255,0.18);padding:8px 16px;border-radius:999px;font-weight:600;font-size:14px;backdrop-filter:blur(4px)}
+    .contact a{color:#e5ecff;text-decoration:none;font-weight:500}
+
+    .main{padding:var(--pad);}
+    .section{margin-bottom:28px;position:relative}
+    h2{
+      font-size:18px;
+      margin-bottom:14px;
+      color:var(--accent);
+      font-weight:700;
+      position:relative;
+    }
+    h2::after{
+      content:"";
+      position:absolute;
+      left:0;bottom:-4px;
+      width:42px;height:3px;border-radius:3px;
+      background:var(--accent2);
+    }
+
+    table{width:100%;border-collapse:collapse;font-size:15px}
+    td{padding:10px 6px;vertical-align:top}
+    td.label{width:40%;color:var(--muted);font-weight:600}
+    td.value{width:60%;font-weight:600;color:#1e293b}
+
+    .footer{margin-top:16px;display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+    .print-btn{
+      margin-left:auto;padding:10px 16px;border-radius:10px;border:0;background:var(--accent);
+      color:white;font-weight:600;cursor:pointer;transition:0.3s ease;
+    }
+    .print-btn:hover{background:#354fff}
+
+    @media print{
+      body{background:white}
+      .container{box-shadow:none;max-width:100%;grid-template-columns:1fr}
+      .side{background:#4b63ff;color:white}
+      .footer,.print-btn{display:none}
+    }
+</style>
+</head>
+<body>
+  <div class="container" role="document" aria-label="Marriage biodata of Golu Kumar Kushwaha">
+    <aside class="side">
+      <div class="avatar">GK</div>
+      <div class="name">Golu Kumar Kushwaha</div>
+      <div class="role">Die Fitter</div>
+      <div class="badge">Diploma</div>
+
+      <div style="width:100%;margin-top:18px;text-align:center">
+        <div style="font-size:13px;opacity:0.9">Contact</div>
+        <div class="contact"><a href="tel:9128604580">+91 91286 04580</a></div>
+      </div>
+
+      <div style="margin-top:20px;font-size:13px;text-align:center;color:rgba(255,255,255,0.9)">Gram + Post:<br><strong>Dauroli, Bihar</strong></div>
+
+    </aside>
+
+    <main class="main">
+      <section class="section">
+        <h2>Personal Information</h2>
+        <table>
+          <tr>
+            <td class="label">Full Name</td>
+            <td class="value">Golu Kumar Kushwaha</td>
+          </tr>
+          <tr>
+            <td class="label">Father's Name</td>
+            <td class="value">Sureman Bhagat</td>
+          </tr>
+          <tr>
+            <td class="label">Date of Birth</td>
+            <td class="value">15/05/1997</td>
+          </tr>
+          <tr>
+            <td class="label">Height</td>
+            <td class="value">5 ft 6 in</td>
+          </tr>
+          <tr>
+            <td class="label">Family</td>
+            <td class="value">Two brothers and one sister</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="section">
+        <h2>Education & Work</h2>
+        <table>
+          <tr>
+            <td class="label">Education</td>
+            <td class="value">Diploma</td>
+          </tr>
+          <tr>
+            <td class="label">Profession</td>
+            <td class="value">Die Fitter</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="section">
+        <h2>Contact</h2>
+        <table>
+          <tr>
+            <td class="label">Phone</td>
+            <td class="value"><a href="tel:9128604580">+91 91286 04580</a></td>
+          </tr>
+        </table>
+      </section>
+
+      <div class="footer">
+        <div>Prepared for marriage introduction</div>
+        <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
